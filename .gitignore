@@ -1,0 +1,15 @@
+# Build output
+build/
+src/CMakeFiles/
+src/cmake_install.cmake
+src/CMakeCache.txt
+src/Makefile
+src/crytotrading
+*.o
+*.d
+
+# CMake generated
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
